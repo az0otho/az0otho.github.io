@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天体浴全部照片博客_自然海滩摄影记录_无衣物海滨影像</title>
+<meta name="description" content="天体浴全部照片博客，专注自然海滩摄影记录与无衣物海滨影像分享，提供拍摄守则、光影解析、海滩资讯与影像赏析，倡导尊重与自律。">
+<meta name="keywords" content="天体浴,天体浴照片,自然海滩摄影,无衣物海滨,海滩影像博客">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="天体浴全部照片博客_自然海滩摄影记录_无衣物海滨影像">
+<meta property="og:description" content="专注自然海滩影像记录与摄影守则分享的中文博客，倡导尊重、自律与安全拍摄。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a8c;
+  --brand-deep:#12505e;
+  --brand-soft:#d9eef1;
+  --accent:#e08b5a;
+  --ink:#12242a;
+  --ink-2:#3a545c;
+  --paper:#f3f8f9;
+  --card:#ffffff;
+  --line:#d5e3e6;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,80,94,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,1rem + .8vw,1.4rem);
+  font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.62em;height:.62em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+nav.primary{margin-left:auto}
+nav.primary ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+nav.primary a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+nav.primary a:hover,nav.primary a.active{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+@media(max-width:820px){
+  .nav-toggle{display:inline-block}
+  nav.primary{width:100%;margin:0;display:none}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.15rem;padding:.5rem 0}
+  nav.primary a{padding:.65rem .9rem;background:var(--card);border:1px solid var(--line)}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(18,80,94,.88),rgba(31,122,140,.62)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero .wrap{padding:clamp(3rem,7vw,5.5rem) 0}
+.hero h1{
+  font-size:clamp(1.7rem,1.2rem + 2.6vw,3rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;
+  text-shadow:0 2px 18px rgba(0,0,0,.3);
+}
+.hero p{max-width:46rem;font-size:clamp(1rem,.95rem + .35vw,1.15rem);margin:0 0 1.6rem;color:#e9f6f8}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--accent);color:#231208}
+.btn-primary:hover{background:#f0a473;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.hero-facts{display:flex;gap:clamp(1rem,4vw,3rem);margin-top:2.2rem;flex-wrap:wrap}
+.hero-facts div strong{display:block;font-size:1.5rem;color:#ffdcbf}
+.hero-facts div span{font-size:.88rem;color:#cfe8ec}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);margin:0 0 .6rem;color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+.sec-head h2::after{
+  content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.sec-head p{color:var(--ink-2);margin:.6rem 0 0}
+
+/* intro grid */
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1rem,3vw,2.2rem);align-items:center}
+@media(max-width:820px){.intro-grid{grid-template-columns:1fr}}
+.figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:var(--card);
+}
+.figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.figure figcaption{padding:.65rem .9rem;font-size:.85rem;color:var(--ink-2);border-top:1px solid var(--line)}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose strong{color:var(--brand-deep)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,2.4vw,1.6rem)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:600;
+}
+.card-foot{margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.5rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.is-like{background:var(--accent);border-color:var(--accent);color:#231208}
+
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+.empty-note{padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:#fff;text-align:center}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.shot{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#0d3a44}
+.shot img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .4s ease,filter .3s}
+.shot:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.shot .cap{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem .85rem .7rem;
+  background:linear-gradient(to top,rgba(9,45,53,.92),rgba(9,45,53,0));
+  color:#eaf7f9;font-size:.82rem;line-height:1.5;
+}
+.shot .cap strong{display:block;font-size:.9rem;color:#ffdcbf}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:st}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:st;content:counter(st,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.2rem;font-size:2.6rem;font-weight:800;
+  color:var(--brand-soft);
+}
+.step h3{margin:.1rem 0 .5rem;font-size:1.02rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:800;flex:none}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* news list */
+.news{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand);transform:translateX(4px)}
+.news-date{
+  font-weight:800;color:var(--brand);font-size:.85rem;white-space:nowrap;
+  background:var(--brand-soft);border-radius:10px;padding:.35rem .6rem;text-align:center;
+}
+.news-item h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;gap:1.6rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.25rem,1.1rem + .9vw,1.8rem)}
+.cta p{margin:0;color:#d9eff3;max-width:38rem}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:#ffdcbf}
+
+/* footer */
+footer.site{background:#0e3b45;color:#c8e2e7;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{margin:0 0 .7rem;color:#fff;font-size:1rem;letter-spacing:.02em}
+footer.site p{margin:0 0 .6rem;font-size:.88rem;color:#a9cdd4}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer.site ul li{margin-bottom:.4rem}
+footer.site a{color:#cde9ee}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#8fb9c1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+#toTop{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand)}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0e3b45;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,40,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:90;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:calc(var(--radius) + 4px);padding:1.6rem 1.5rem;
+  width:100%;max-width:460px;box-shadow:0 18px 50px rgba(6,32,40,.35);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.15rem}
+.modal p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+.modal-actions .btn{padding:.55rem 1.1rem;font-size:.92rem}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>天体浴全部照片博客</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单 ☰</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于博客</a></li>
+        <li><a href="#guide">拍摄守则</a></li>
+        <li><a href="#works">影像赏析</a></li>
+        <li><a href="#field">自然海滩纪实</a></li>
+        <li><a href="#news">海滩资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">投稿联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <h1>天体浴全部照片博客：记录自然海滩的每一束光</h1>
+      <p>这里不追逐猎奇，只保存真实的自然海滩影像记录。天体浴全部照片博客把镜头对准退潮后的礁石、正午的浪线、黄昏的沙脊与远岸的灯塔，用尊重与自律的方式，讲述无衣物海滨区域特有的光线、潮汐与人文气息。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">进入影像赏析</a>
+        <a class="btn btn-ghost" href="#guide">先读拍摄守则</a>
+      </div>
+      <div class="hero-facts">
+        <div><strong>1280+</strong><span>张已归档影像</span></div>
+        <div><strong>36</strong><span>处海岸采风点</span></div>
+        <div><strong>9 年</strong><span>持续记录时间</span></div>
+        <div><strong>100%</strong><span>尊重与自律原则</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于天体浴全部照片博客</h2>
+        <p>一个由海岸摄影爱好者共同维护的长篇影像档案，专注自然海滩的公共空间记录与摄影伦理讨论。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="prose">
+          <p><strong>天体浴全部照片博客</strong>成立于九年前，最初只是几位潜水与非潜水摄影者在同一片自然海滩上的照片交换。随着归档数量增加，我们把它整理成一个面向公众的影像博客：以自然海滩摄影为主线，介绍无衣物海滨区域的潮汐规律、日照角度与公共礼仪，让对天体浴文化好奇的人，能通过克制、体面的影像理解它的真实样貌。</p>
+          <p>博客内容分为四条线索：影像赏析、拍摄守则、自然海滩纪实与各地海滩资讯。我们坚持<strong>不摆拍、不追踪、不放大</strong>的三条编辑底线，所有公开画面都来自公开且允许拍摄的海岸公共空间，涉及人物的影像经过模糊与裁切处理，只保留光影与环境的叙事价值。</p>
+          <p>与一般的风景博客不同，这里更关注“时间”。同一个礁石平台，清晨、正午、退潮、涨潮四个时段的色调差异可以达到两个色温等级；同一段沙脊在冬夏两季的坡度变化会改变镜头里的构图重心。我们把这类观察写成解析，也把它们写进每一条图注，供同好比对与复拍。</p>
+          <p>如果你也热爱自然海滩摄影，欢迎先读我们的拍摄守则，再带着相机去海边。我们相信，好的影像来自自律，而自律让更多人愿意理解并尊重这一片海岸。</p>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1000&q=60" alt="自然海滩退潮后的宽阔礁石平台与远处浪线，天体浴影像记录中的典型光线场景" loading="lazy">
+          <figcaption>清晨退潮后的礁石平台，是自然海滩摄影最容易获得层次光线的时段。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#eaf3f5">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>天体浴摄影的四条基本守则</h2>
+        <p>在无衣物海滨区域拍摄，镜头之外更重要的是边界感。以下四条是我们在长期采风中总结的核心原则。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先确认区域属性</h3>
+          <p>抵达之前查明该海滩是否属于公开允许的无衣物海滩，查看当地管理规定与季节开放时段，避免在禁止区域拍摄造成误解与纠纷。</p>
+        </article>
+        <article class="step">
+          <h3>保持拍摄距离</h3>
+          <p>建议使用中长焦在二十米以外取景，让环境光影成为主体。近距离拍摄必须获得明确同意，未获同意时以背影、背影轮廓或空景为主。</p>
+        </article>
+        <article class="step">
+          <h3>人物未经许可不公开</h3>
+          <p>博客对外发布的影像默认做面部模糊与局部裁切，仅保留姿态与环境关系。任何可识别个体的照片，都必须有书面授权才能进入归档。</p>
+        </article>
+        <article class="step">
+          <h3>不打扰、不追随</h3>
+          <p>拍摄者应像阅读风景一样阅读海滩，不跟拍移动中的人物，不在他人休息点附近长时间停留，垃圾带走，潮间带生物不触碰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>影像赏析：天体浴照片的选题与筛选</h2>
+        <p>用标签和关键词快速定位你感兴趣的海岸影像，页面会在前端即时筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索影像主题，如：礁石、晨光、灯塔、潮汐…" aria-label="搜索影像主题">
+        <button class="chip active" data-filter="全部">全部</button>
+        <button class="chip" data-filter="晨昏光">晨昏光</button>
+        <button class="chip" data-filter="礁石">礁石</button>
+        <button class="chip" data-filter="潮汐">潮汐</button>
+        <button class="chip" data-filter="人文">人文</button>
+        <button class="chip" data-filter="灯塔">灯塔</button>
+      </div>
+      <p class="filter-note" id="filterNote">共 6 组影像，点击标签或输入关键词进行筛选。</p>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card work" data-cat="晨昏光" data-title="晨光沙滩长影 自然海滩摄影">
+          <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=60" alt="清晨低角度阳光洒在空旷沙滩上，形成修长阴影的自然海滩摄影作品" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">晨昏光</span><span class="tag">沙滩</span></div>
+            <h3>晨光沙滩长影</h3>
+            <p>日出后二十分钟的低角度光，让沙面颗粒产生细腻纹理，是记录自然海滩最稳妥的开场镜头。</p>
+            <div class="card-foot">
+              <button class="mini-btn js-like" aria-label="点赞">♥ 点赞 <span class="num">128</span></button>
+              <button class="mini-btn js-fav" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="礁石" data-title="礁石平台层次 无衣物海滨取景">
+          <img src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=800&q=60" alt="退潮后裸露的层状礁石平台与浅水反光，常见于自然海滩摄影采风点" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">礁石</span><span class="tag">退潮</span></div>
+            <h3>礁石平台层次</h3>
+            <p>层状岩面在侧光下形成天然引导线，拍摄时压低机位可让海平线与岩层产生呼应。</p>
+            <div class="card-foot">
+              <button class="mini-btn js-like" aria-label="点赞">♥ 点赞 <span class="num">96</span></button>
+              <button class="mini-btn js-fav" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="潮汐" data-title="潮汐线与浪花 海滨影像记录">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=60" alt="海浪冲刷沙滩留下的潮汐线，用于记录天体浴海滩潮位变化的影像" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">潮汐</span><span class="tag">浪花</span></div>
+            <h3>潮汐线与浪花</h3>
+            <p>1/500 秒冻结浪尖，或 1/2 秒拉出柔和雾化，两种处理方式呈现完全不同的情绪。</p>
+            <div class="card-foot">
+              <button class="mini-btn js-like" aria-label="点赞">♥ 点赞 <span class="num">154</span></button>
+              <button class="mini-btn js-fav" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="人文" data-title="海岸背影与公共礼仪 海滩人文瞬间">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" alt="远距离拍摄的海滩背影剪影，体现自然海滩公共空间的人文氛围" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">人文</span><span class="tag">背影</span></div>
+            <h3>海岸背影与公共礼仪</h3>
+            <p>以远景剪影记录人与海的关系，既保留叙事，也避免对个体造成打扰，是博客推荐的处理方式。</p>
+            <div class="card-foot">
+              <button class="mini-btn js-like" aria-label="点赞">♥ 点赞 <span class="num">207</span></button>
+              <button class="mini-btn js-fav" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="灯塔" data-title="远岸灯塔与夜潮 海岸地标影像">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=60" alt="蓝色时刻的海岸灯塔与暗色海水，构成天体浴海滩取景的地标参照物" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">灯塔</span><span class="tag">蓝调</span></div>
+            <h3>远岸灯塔与夜潮</h3>
+            <p>蓝调时刻曝光需延长至数秒，三脚架加反光板预升，可得干净的海面与暖色灯影。</p>
+            <div class="card-foot">
+              <button class="mini-btn js-like" aria-label="点赞">♥ 点赞 <span class="num">73</span></button>
+              <button class="mini-btn js-fav" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work" data-cat="晨昏光" data-title="黄昏沙脊 天体浴沙滩光影">
+          <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=60" alt="黄昏暖光下的沙脊纹理与海面反光，自然海滩摄影常用构图" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span class="tag">晨昏光</span><span class="tag">沙脊</span></div>
+            <h3>黄昏沙脊</h3>
+            <p>逆光下沙脊边缘会亮起一道金线，用点测光对准亮部可保留高光并压暗海面。</p>
+            <div class="card-foot">
+              <button class="mini-btn js-like" aria-label="点赞">♥ 点赞 <span class="num">112</span></button>
+              <button class="mini-btn js-fav" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的影像主题，试试“礁石”“晨昏光”或清空搜索词。</p>
+    </div>
+  </section>
+
+  <section id="field" style="background:#eaf3f5">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>自然海滩纪实：六处常见取景地的影像笔记</h2>
+        <p>以下取景地均来自公开海岸公共空间，笔记侧重光线条件与拍摄时机，不涉及具体人物信息。</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1468413253725-0d5181091126?auto=format&fit=crop&w=800&q=60" alt="朝东的弧形海湾日出景色，无衣物海滨摄影推荐取景角度" loading="lazy">
+          <figcaption class="cap"><strong>东向弧形湾</strong>日出后十五分钟，浪线最平，适合拍沙面反光。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=60" alt="退潮后露出的潮间带礁石群，天然海景点缀海星与海藻" loading="lazy">
+          <figcaption class="cap"><strong>潮间带礁石群</strong>大潮退后才能进入，务必查看潮汐表再行动。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=60" alt="正午阳光下的浅海蓝绿色水体，清澈见底的自然海滩" loading="lazy">
+          <figcaption class="cap"><strong>浅海蓝绿段</strong>正午顶光下水色最通透，注意加装偏振镜控制反光。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=60" alt="涨潮时海水漫过沙洲形成的浅滩，天体浴区域常见的潮汐景观" loading="lazy">
+          <figcaption class="cap"><strong>涨潮沙洲</strong>水位每二十分钟变化一次，低机位可拍出流动感。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=60" alt="傍晚海岸灯塔剪影与粉色晚霞，海岸摄影地标" loading="lazy">
+          <figcaption class="cap"><strong>灯塔岬角</strong>日落前二十分钟到达，可同时拍到暖霞与蓝调。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=800&q=60" alt="海岸防浪石堤与远处海面，自然海滩边界取景参考" loading="lazy">
+          <figcaption class="cap"><strong>防浪石堤</strong>用于界定海滩边界，也是长曝的好前景。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>海滩资讯与影像观察</h2>
+        <p>近期与自然海滩、潮汐摄影和公共海岸管理相关的动态整理。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time class="news-date" datetime="2026-11-28">11/28</time>
+          <div>
+            <h3>冬季低潮窗口期开启，摄影者可提前规划海岸行程</h3>
+            <p>本月下旬起连续出现大潮低水位，礁石平台裸露时间比夏季平均延长约四十分钟，适合拍摄层状岩面与潮池细节。博客建议提前一天核对当日潮位表，并在退潮前抵达完成机位勘察。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time class="news-date" datetime="2026-11-19">11/19</time>
+          <div>
+            <h3>多片自然海滩新增公共提示牌，强调安静与边界感</h3>
+            <p>沿海管理方在若干无衣物海滨区域的入口增设提示牌，内容集中在垃圾带走、不追逐野生动物与避免近距离拍摄。博客认为这类提示与摄影守则方向一致，有助于公共空间长期维持良好秩序。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time class="news-date" datetime="2026-11-06">11/06</time>
+          <div>
+            <h3>博客影像归档计划升级：新增时间轴与复拍对照</h3>
+            <p>本月起，天体浴全部照片博客的归档系统加入时间轴视图，同一取景点的不同年份照片可并排对照，用以观察沙脊变化、礁石磨蚀与海线位置。第一批上线的是弧形湾与潮间带礁石群两组。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time class="news-date" datetime="2026-10-22">10/22</time>
+          <div>
+            <h3>海岸摄影器材讨论：中长焦在海滩记录中的优势</h3>
+            <p>多位投稿者反馈，70-200mm 焦段在自然海滩上更易获得松散而克制的画面，既保留环境，又自然避免过度接近。博客后续将整理一份针对海风、盐雾环境的镜头维护清单。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于天体浴影像记录、拍摄伦理与投稿的常见问题。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>拍摄自然海滩时，如何判断画面的边界是否合适？</summary>
+          <p>一个简单的自问：如果画面中的人是你自己或家人，你是否愿意这样被公开？博客的标准是，环境信息占比应不少于画面的三分之二，人物以背影、剪影或远景出现，不做局部特写。</p>
+        </details>
+        <details class="faq">
+          <summary>博客里的天体浴照片为什么会做模糊和裁切处理？</summary>
+          <p>这是编辑伦理的统一要求。公开影像的意义在于呈现海岸的光与空间，而非识别个体。模糊与裁切既保护被摄者，也让观看者把注意力放回环境本身。</p>
+        </details>
+        <details class="faq">
+          <summary>投稿需要提供哪些信息？</summary>
+          <p>请附上拍摄地点类型、拍摄时段与光线条件、所用焦段、是否获得人物授权，以及你对这张照片的简短观察。审核周期一般为五到七个工作日。</p>
+        </details>
+        <details class="faq">
+          <summary>为什么博客里会看到不同年份的同一处海滩？</summary>
+          <p>自然海岸是持续变化的现场。沙脊会被风与浪逐年改写，礁石会被磨蚀，海线位置也会因季节性沉积而移动。时间轴对照正是本博客最重视的记录方式。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的海岸观察写进博客</h2>
+          <p>在遵守拍摄守则的前提下，欢迎投稿自然海滩摄影作品与文字笔记。让我们一起把这片海岸的光线、潮汐与礼仪，记录得更完整一些。</p>
+        </div>
+        <button class="btn btn-primary" id="openModal">打开投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site" id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天体浴全部照片博客</h4>
+        <p>一个关于自然海滩摄影记录与影像伦理的中文博客，坚持尊重、自律与克制。所有影像均来自公开海岸公共空间，人物默认做模糊处理。</p>
+        <p>投稿与纠错：editor@natbathphoto.example</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">关于博客</a></li>
+          <li><a href="#guide">拍摄守则</a></li>
+          <li><a href="#works">影像赏析</a></li>
+          <li><a href="#field">自然海滩纪实</a></li>
+          <li><a href="#news">海滩资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词与主题</h4>
+        <ul>
+          <li>天体浴全部照片博客</li>
+          <li>自然海滩摄影记录</li>
+          <li>无衣物海滨影像</li>
+          <li>潮汐与海岸光线</li>
+          <li>海岸摄影伦理守则</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天体浴全部照片博客 · 影像用于非商业记录与交流</span>
+      <span>页面于 2026 年 12 月整理更新</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>请准备：拍摄地类型、时段与光线说明、焦段信息、授权确认，以及一至两百字的观察笔记。审核一般五至七个工作日，通过后编辑会通过邮件确认发布形式。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" id="copyMail">复制投稿邮箱</button>
+      <button class="btn btn-primary" id="closeModal">好的</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var num = parseInt(numEl.textContent, 10);
+      var on = btn.classList.toggle('is-like');
+      numEl.textContent = on ? num + 1 : num - 1;
+      if(on){ toast('已为这组影像点赞'); }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = activeFilter === '全部' || cat === activeFilter;
+      var okKw = kw === '' || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyNote.hidden = visible !== 0;
+    filterNote.textContent = '共 ' + visible + ' 组影像' + (activeFilter === '全部' ? '' : '（标签：' + activeFilter + '）') + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var copyMail = document.getElementById('copyMail');
+  openModal.addEventListener('click', function(){ mask.classList.add('open'); });
+  closeModal.addEventListener('click', function(){ mask.classList.remove('open'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('open'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ mask.classList.remove('open'); } });
+  copyMail.addEventListener('click', function(){
+    var mail = 'editor@natbathphoto.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){ toast('投稿邮箱已复制'); }, function(){ toast('复制失败，请手动复制'); });
+    } else {
+      toast('请手动复制：' + mail);
+    }
+  });
+
+  /* 当前导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos){ idx = i; } });
+    links.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "天体浴全部照片博客",
+  "alternateName": "自然海滩摄影记录",
+  "description": "专注自然海滩摄影记录与无衣物海滨影像分享的中文博客，提供拍摄守则、光影解析与海岸资讯。",
+  "url": "https://www.natbathphoto.example/",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "keywords": "天体浴,天体浴照片,自然海滩摄影,无衣物海滨,海滩影像博客",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天体浴全部照片博客",
+    "email": "editor@natbathphoto.example"
+  }
+}
+</script>
+</body>
+  </html>
