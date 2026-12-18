@@ -1,0 +1,1049 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九1麻花_九1麻花手工麻花_九1麻花传统糕点</title>
+<meta name="description" content="九1麻花专注手工麻花制作，甄选面粉与植物油，酥脆不油，含原味、海苔、芝麻等口味，提供礼盒定制与预订服务。">
+<meta name="keywords" content="九1麻花,手工麻花,传统糕点,麻花礼盒">
+<meta name="author" content="九1麻花">
+<link rel="canonical" href="https://www.jiu1mahua.example/">
+<style>
+:root{
+  --brand:#b8452f;
+  --brand-dark:#8a2f1f;
+  --brand-soft:#fbe9e3;
+  --gold:#e0a03a;
+  --ink:#2a2422;
+  --ink-soft:#5c514d;
+  --line:#e6dcd6;
+  --bg:#fdf8f4;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(90,50,35,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+
+/* 顶部条 */
+.topbar{
+  background:var(--brand-dark);
+  color:#fdeee8;
+  font-size:.85rem;
+  padding:.4rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,248,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand-dark);letter-spacing:.05em}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#f6c98a,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 3px 10px rgba(184,69,47,.35);
+}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav.main a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.85rem;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;color:var(--brand-dark);font-size:1.2rem;
+}
+.search-tip{font-size:.82rem;color:var(--brand-dark);padding:.2rem 0 .6rem;display:none}
+.search-tip.show{display:block}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;padding:clamp(2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,#f7d9c9 0%,rgba(253,248,244,0) 55%),
+             radial-gradient(circle at 8% 88%,#f9e3cd 0%,rgba(253,248,244,0) 45%);
+  z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.18em;padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-soft);max-width:34rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.75rem 1.6rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(184,69,47,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-media{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft)}
+.alt-bg{background:linear-gradient(180deg,#fff 0%,#fdf3ec 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 工艺卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(90,50,35,.14);border-color:#f0c4b4}
+.card .num{
+  width:40px;height:40px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* 口味筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1.1rem;font:inherit;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(90,50,35,.14)}
+.product img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.product-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.product-tag{align-self:flex-start;background:var(--brand-soft);color:var(--brand-dark);font-size:.75rem;padding:.15rem .6rem;border-radius:999px;font-weight:700}
+.product-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font:inherit;font-size:.82rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;gap:.3rem;align-items:center;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.fav-btn{
+  border:0;background:transparent;font-size:1.15rem;cursor:pointer;line-height:1;color:#c9b9b2;transition:.2s;padding:.1rem .2rem;
+}
+.fav-btn:hover{transform:scale(1.15)}
+.fav-btn.on{color:var(--gold)}
+.empty-note{display:none;color:var(--ink-soft);padding:1.2rem 0}
+
+/* 时间轴 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:20px;height:20px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.05rem}
+.timeline p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+.avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#f0b48d,var(--brand));color:#fff;display:grid;place-items:center;font-weight:700}
+.review .who strong{display:block;font-size:.95rem}
+.review .who span{font-size:.8rem;color:var(--ink-soft)}
+.stars{color:var(--gold);letter-spacing:.1em;font-size:.9rem}
+.review p{font-size:.94rem;color:var(--ink-soft);margin:.4rem 0 0}
+.review-actions{margin-top:.9rem;display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* 合作/资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.news time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.05em}
+.news h3{font-size:1.02rem;margin:.45rem 0 .5rem}
+.news p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq{max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .2s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1.1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#d0663f);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#fdeee8;margin-bottom:0}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  border:0;border-radius:10px;padding:.75rem 1rem;font:inherit;font-size:.92rem;background:rgba(255,255,255,.95);color:var(--ink);
+}
+.cta-form button{
+  border:0;border-radius:10px;padding:.8rem 1rem;font:inherit;font-weight:700;cursor:pointer;
+  background:#fff;color:var(--brand-dark);transition:.2s;
+}
+.cta-form button:hover{background:#fbe0d4}
+.form-msg{font-size:.85rem;color:#ffe7d8;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#2a2422;color:#d9cdc7;padding:3rem 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#d9cdc7;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.9rem;color:#b8a9a2;margin:0 0 .6rem}
+.foot-bottom{border-top:1px solid #443b37;margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9c8d87;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 工具按钮 */
+.fab{position:fixed;right:1.1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:70}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  cursor:pointer;font-size:1rem;box-shadow:var(--shadow);transition:.2s;
+}
+.fab button:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2a2422;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,36,34,.55);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-soft)}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font:inherit;font-size:.92rem;margin-bottom:.8rem;
+}
+.modal-close{
+  border:0;background:var(--brand-soft);color:var(--brand-dark);border-radius:10px;padding:.55rem 1rem;
+  font:inherit;font-weight:700;cursor:pointer;margin-top:.4rem;
+}
+.modal-close:hover{background:#f6d6c9}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.product-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  nav.main.open{max-height:26rem}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 5vw 1rem}
+  nav.main ul li a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .nav-actions .search-box{display:none}
+  .grid-3,.product-grid,.news-grid,.review-grid{grid-template-columns:1fr}
+  .hero{padding-top:1.5rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .container{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>九1麻花 · 手工现炸 · 每日限量</span>
+    <span>预订与礼盒定制热线 400-888-9010</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="九1麻花首页">
+      <span class="logo-mark" aria-hidden="true">九一</span>
+      九1麻花
+    </a>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#flavor">口味系列</a></li>
+        <li><a href="#timeline">发展历程</a></li>
+        <li><a href="#review">食客评价</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#order">预订联系</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" role="search" onsubmit="return doSearch(event)">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索九1麻花口味</label>
+        <input id="siteSearch" type="search" placeholder="搜索口味或礼盒" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="container"><div class="search-tip" id="searchTip" role="status" aria-live="polite"></div></div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">手工麻花 · 传统糕点</span>
+        <h1>九1麻花，把一根酥脆做到<span>刚刚好</span></h1>
+        <p class="lead">九1麻花坚持小批量手工搓制，低油温慢炸，晾凉后自然脆响。原味、海苔、芝麻、椒盐四种经典风味，既能散称论斤，也能装成体面礼盒。从面团的软硬到油温的高低，每一道工序都由老师傅守着一口大锅完成。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#flavor">查看口味系列</a>
+          <a class="btn btn-ghost" href="#order">预约礼盒</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18 道</strong><span>手工工序</span></div>
+          <div><strong>4 种</strong><span>经典口味</span></div>
+          <div><strong>6 小时</strong><span>当日现炸现售</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=70" alt="九1麻花手工搓制的麻花摆放于木质托盘，表皮金黄酥脆" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>九1麻花的故事</h2>
+        <p>九1麻花起步于一条老街的临街小铺，最初的招牌只有一块手写的木板。那时的念头很简单：把麻花做酥，把客人做成回头客。多年过去，配方没有大改，麻花仍然是手工搓、手工拧、手工下锅，只是油更清、面粉更讲究、包装更合心意。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>只用当季面粉</h3>
+          <p>九1麻花选用筋度适中的中筋面粉，与少量小麦淀粉搭配，既保证搓条时的延展性，也让成品咬下去有清脆的断口，而不是油腻的软塌。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>油温全凭经验</h3>
+          <p>麻花下锅时油温偏低，让内部缓慢定型；出锅前再略微升温，把多余油分逼出去。这套节奏没有写死的数字，全靠师傅盯颜色、听声响来判断。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>凉透才装袋</h3>
+          <p>刚出锅的麻花要摊开晾凉，水汽散尽才封袋。九1麻花宁可多等半小时，也不让热气回到袋子里，这样酥脆感能保持更久。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section id="craft">
+    <div class="container">
+      <div class="section-head">
+        <h2>九1麻花的制作工艺</h2>
+        <p>一根麻花从面团到成品，前后要经过和面、醒发、分剂、搓条、上劲、拧股、下锅、翻炸、控油、晾凉与检品等环节。以下是九1麻花最看重的四道关口。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">和</div>
+          <h3>和面与醒发</h3>
+          <p>面粉、水、油与少量糖盐按比例混合，揉至表面光滑后静置醒发。醒发不足，搓条时容易回缩开裂；醒发过头，麻花膨胀松散，影响外形。</p>
+        </article>
+        <article class="card">
+          <div class="num">拧</div>
+          <h3>搓条与上劲</h3>
+          <p>面剂搓成长条，双手反向用力上劲，让面条形成细密纹理。上劲越均匀，下锅后的蓬松度越一致，麻花的螺旋纹路也更清晰好看。</p>
+        </article>
+        <article class="card">
+          <div class="num">炸</div>
+          <h3>低油温慢炸</h3>
+          <p>九1麻花采用低温入锅、中温定型、高温收尾的三段炸法，让内部熟透、表皮金黄，成品含油量控制得当，入口酥而不腻。</p>
+        </article>
+        <article class="card">
+          <div class="num">晾</div>
+          <h3>控油与晾凉</h3>
+          <p>出锅后先静置控油，再平铺晾凉。师傅会逐根检查色泽与形状，断条、焦边、弹性不足的一律挑出，不进入包装环节。</p>
+        </article>
+        <article class="card">
+          <div class="num">装</div>
+          <h3>称重与封袋</h3>
+          <p>散装麻花按客选重量现称，礼盒装按口味分区摆放。封袋时排出多余空气，附上当日制作批次，方便顾客查看新鲜度。</p>
+        </article>
+        <article class="card">
+          <div class="num">存</div>
+          <h3>避光与密封</h3>
+          <p>麻花怕潮不怕冷。未开封的九1麻花置于阴凉干燥处即可，建议开封后尽快食用；如需长期保存，可密封后冷藏，复热片刻更酥。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口味系列 -->
+  <section id="flavor" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>九1麻花口味系列</h2>
+        <p>点击下方标签筛选你想要的九1麻花口味，也可以在看中后点亮收藏，方便下次直接预订。</p>
+      </div>
+      <div class="filters" role="group" aria-label="口味筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="classic">经典原味</button>
+        <button class="chip" data-filter="seaweed">海苔咸香</button>
+        <button class="chip" data-filter="sesame">芝麻醇香</button>
+        <button class="chip" data-filter="pepper">椒盐微辣</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="classic" data-name="原味小麻花">
+          <img src="https://images.unsplash.com/photo-1519111652105-a0e5b8c1b0e2?auto=format&fit=crop&w=700&q=70" alt="九1麻花原味小麻花，金黄螺旋造型堆放在陶盘中">
+          <div class="product-body">
+            <span class="product-tag">经典原味</span>
+            <h3>原味小麻花</h3>
+            <p>不抢味的基础款，只靠面粉与油的香气说话。适合第一次尝试九1麻花的人，也适合配茶、配粥。</p>
+            <div class="product-foot">
+              <span class="unit">散称 / 礼盒装</span>
+              <span>
+                <button class="like-btn" type="button" aria-label="点赞原味小麻花">♥ <span class="count">128</span></button>
+                <button class="fav-btn" type="button" aria-label="收藏原味小麻花">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="seaweed" data-name="海苔麻花">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=70" alt="九1麻花海苔麻花表面均匀裹着绿色海苔碎，咸香酥脆">
+          <div class="product-body">
+            <span class="product-tag">海苔咸香</span>
+            <h3>海苔麻花</h3>
+            <p>海苔碎在搓条前裹入面身，炸后香气更突出。咸鲜不齁，追剧时很容易一根接一根。</p>
+            <div class="product-foot">
+              <span class="unit">散称 / 礼盒装</span>
+              <span>
+                <button class="like-btn" type="button" aria-label="点赞海苔麻花">♥ <span class="count">204</span></button>
+                <button class="fav-btn" type="button" aria-label="收藏海苔麻花">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="sesame" data-name="芝麻麻花">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="九1麻花芝麻麻花撒满白芝麻，色泽金黄有光泽">
+          <div class="product-body">
+            <span class="product-tag">芝麻醇香</span>
+            <h3>芝麻麻花</h3>
+            <p>白芝麻现炒后拌入，咬破时能闻到明显的坚果香。甜度低，老人和孩子都能接受。</p>
+            <div class="product-foot">
+              <span class="unit">散称 / 礼盒装</span>
+              <span>
+                <button class="like-btn" type="button" aria-label="点赞芝麻麻花">♥ <span class="count">176</span></button>
+                <button class="fav-btn" type="button" aria-label="收藏芝麻麻花">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="pepper" data-name="椒盐麻花">
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=700&q=70" alt="九1麻花椒盐麻花带有细小椒盐颗粒，适合作为零食">
+          <div class="product-body">
+            <span class="product-tag">椒盐微辣</span>
+            <h3>椒盐麻花</h3>
+            <p>花椒与盐先烘后磨，撒得克制。微微麻口，越嚼越有层次，适合口味偏咸的食客。</p>
+            <div class="product-foot">
+              <span class="unit">散称 / 礼盒装</span>
+              <span>
+                <button class="like-btn" type="button" aria-label="点赞椒盐麻花">♥ <span class="count">142</span></button>
+                <button class="fav-btn" type="button" aria-label="收藏椒盐麻花">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="classic sesame" data-name="九1麻花双享礼盒">
+          <img src="https://images.unsplash.com/photo-1512238701577-f182d9ef8af7?auto=format&fit=crop&w=700&q=70" alt="九1麻花双味礼盒内含原味与芝麻麻花，礼盒外观简洁大方">
+          <div class="product-body">
+            <span class="product-tag">礼盒推荐</span>
+            <h3>双享礼盒</h3>
+            <p>原味与芝麻各半，独立小袋分装。礼盒自带手写卡片位，节日走亲访友不必再另外包装。</p>
+            <div class="product-foot">
+              <span class="unit">礼盒装 / 可定制</span>
+              <span>
+                <button class="like-btn" type="button" aria-label="点赞双享礼盒">♥ <span class="count">251</span></button>
+                <button class="fav-btn" type="button" aria-label="收藏双享礼盒">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="seaweed pepper" data-name="九1麻花咸香组合">
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=700&q=70" alt="九1麻花咸香组合包含海苔与椒盐两种口味，适合办公分享">
+          <div class="product-body">
+            <span class="product-tag">咸香组合</span>
+            <h3>咸香组合装</h3>
+            <p>海苔与椒盐搭配，一袋里两种咸口。办公室下午茶、长途出行分享都方便，不易吃腻。</p>
+            <div class="product-foot">
+              <span class="unit">组合装</span>
+              <span>
+                <button class="like-btn" type="button" aria-label="点赞咸香组合装">♥ <span class="count">98</span></button>
+                <button class="fav-btn" type="button" aria-label="收藏咸香组合装">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">暂时没有匹配的九1麻花口味，换一个关键词再试试。</p>
+    </div>
+  </section>
+
+  <!-- 发展历程 -->
+  <section id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <h2>九1麻花的发展历程</h2>
+        <p>从一块木板招牌到固定门店，九1麻花走得不快，但每一步都留下了可以回看的时间节点。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <h3>起步：一间临街小铺</h3>
+          <p>九1麻花在老街支起第一口油锅，只卖原味一种麻花。每天现炸现售，卖完收摊，靠口碑留下了第一批熟客。</p>
+        </li>
+        <li>
+          <h3>口味拓展：从一到四</h3>
+          <p>在顾客反复提议下，九1麻花陆续加入海苔、芝麻与椒盐三种风味，并固定了每一款的投料比例，保证不同批次口味稳定。</p>
+        </li>
+        <li>
+          <h3>礼盒定制：适配节日场景</h3>
+          <p>开始接受节前预订，礼盒内部分区摆放、独立小袋封装，并支持添加手写祝福卡片，成为走亲访友时常被提起的伴手礼。</p>
+        </li>
+        <li>
+          <h3>品控升级：批次可追溯</h3>
+          <p>每批九1麻花加贴制作日期与批次编号，原料与用油记录同步留存，遇有疑问可快速核对，售后处理更直接。</p>
+        </li>
+        <li>
+          <h3>如今：依然手工搓制</h3>
+          <p>设备可以帮忙称重、封口，但搓条与拧股仍交给师傅的手。九1麻花认为，麻花的酥脆有一半是在案板上决定的。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 食客评价 -->
+  <section id="review" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>食客怎么说</h2>
+        <p>以下内容整理自门店顾客的常见反馈，九1麻花保留了原始语气，只做了语句通顺处理。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div>
+              <strong>陈女士</strong>
+              <span>常客 · 原味小麻花</span>
+            </div>
+          </div>
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>第一次买是因为路过闻到香味。九1麻花比想象中的酥，袋子打开就有咔嚓声，配茶很合适，家里老人牙口一般也说咬得动。</p>
+          <div class="review-actions">
+            <button class="like-btn" type="button" aria-label="点赞陈女士的评价">♥ <span class="count">37</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <strong>林先生</strong>
+              <span>公司团购 · 双享礼盒</span>
+            </div>
+          </div>
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>年会伴手礼订了礼盒，独立小袋很方便，包装不花哨。同事反馈海苔口味最受欢迎，年后再来补订一批。</p>
+          <div class="review-actions">
+            <button class="like-btn" type="button" aria-label="点赞林先生的评价">♥ <span class="count">22</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div>
+              <strong>周同学</strong>
+              <span>宿舍零食 · 椒盐麻花</span>
+            </div>
+          </div>
+          <span class="stars" aria-label="四星评价">★★★★☆</span>
+          <p>椒盐的麻味刚刚好，不会太冲。九1麻花的分量给得实在，一小袋能撑一晚上复习。希望以后能出小包装。</p>
+          <div class="review-actions">
+            <button class="like-btn" type="button" aria-label="点赞周同学的评价">♥ <span class="count">15</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar" aria-hidden="true">许</span>
+            <div>
+              <strong>许阿姨</strong>
+              <span>节前预订 · 芝麻麻花</span>
+            </div>
+          </div>
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>芝麻香很明显，甜度低，孙子孙女也爱吃。九1麻花每次都会告知哪天炸的，这点让人放心。</p>
+          <div class="review-actions">
+            <button class="like-btn" type="button" aria-label="点赞许阿姨的评价">♥ <span class="count">29</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>九1麻花品牌资讯</h2>
+        <p>门店公告、原料说明与节令活动，均在此同步更新。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>冬季常温保存提示</h3>
+          <p>气温下降后麻花更易保持酥脆，但仍需避光密封。九1麻花建议开封后在三天内食用完毕，若有剩余可密封冷藏，食用前空气炸锅回热两分钟。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-16">2026年11月16日</time>
+          <h3>新增海苔口味试吃装</h3>
+          <p>为方便首次购买的顾客，九1麻花在门店推出四种口味的小份试吃装，可一次尝遍原味、海苔、芝麻与椒盐，再决定袋装或礼盒装。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-02">2026年11月02日</time>
+          <h3>节前礼盒预订开放</h3>
+          <p>年末礼盒预订通道已开放，支持手写卡片代写与指定送达日期。九1麻花建议提前三天下单，以便安排当日现炸与分装。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-18">2026年10月18日</time>
+          <h3>面粉批次更换说明</h3>
+          <p>九1麻花完成一轮面粉供应商评估，新批次面粉筋度保持稳定，搓条手感与成品酥脆度经多轮试炸后确认无明显差异。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-05">2026年10月05日</time>
+          <h3>门店营业时间调整</h3>
+          <p>受节假日客流影响，门店午后加炸一次。九1麻花目前每日两次出锅，上午十点与下午三点各一批，售罄即止。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-09-20">2026年09月20日</time>
+          <h3>控油工艺小幅优化</h3>
+          <p>九1麻花调整了出锅前的升温节奏，进一步减少表皮残油。试吃反馈显示酥脆感保持，入口更显清爽。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于九1麻花的常见问题</h2>
+        <p>点击问题即可展开查看解答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九1麻花能保存多久？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常温密封条件下，九1麻花一般可保存七到十天，具体以包装标注的制作日期为准。开封后空气湿度会迅速影响酥脆感，建议尽快食用；如要延长保存，可密封后冷藏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">礼盒可以定制口味和卡片吗？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。九1麻花礼盒支持自选口味组合，常见搭配是原味加芝麻、海苔加椒盐。卡片可代写祝福语，下单时备注即可，字数建议控制在三十字以内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">散称和礼盒的麻花工艺一样吗？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>完全一样。九1麻花先统一炸制与晾凉，再按销售方式分装。差别只在于包装形态与是否独立小袋，口味与酥脆度没有区别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">当天能买到现炸的九1麻花吗？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>门店每日两次出锅，上午十点与下午三点各一批。九1麻花建议在出锅后一小时到店选购，此时香气与酥脆度最佳。节假日前建议提前电话确认余量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">对油和面粉有特别说明吗？ <span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>九1麻花使用当季中筋面粉与植物油炸制，每批炸制后都会记录用油情况，并按周期更换。原料与批次信息同步留存，有疑问可致电或到店查询。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预订联系 -->
+  <section id="order">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>预订九1麻花，留下联系方式即可</h2>
+          <p>散称、礼盒、节前团购均可预订。提交后我们会在一个工作日内回电确认口味、份数与取货时间，不收取任何预付款。</p>
+        </div>
+        <form class="cta-form" id="orderForm">
+          <label for="orderPhone" style="position:absolute;left:-9999px">联系电话</label>
+          <input id="orderPhone" type="tel" placeholder="请输入手机号" required>
+          <label for="orderNote" style="position:absolute;left:-9999px">预订说明</label>
+          <input id="orderNote" type="text" placeholder="口味与份数，例如：海苔两盒">
+          <button type="submit">提交预订</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>九1麻花</h3>
+        <p>手工搓制的九1麻花，酥脆不油，散称与礼盒可选。坚持小批量现炸，批次可追溯。</p>
+        <p>预订热线：400-888-9010<br>门店地址：老街中段 18 号</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#flavor">口味系列</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门口味</h3>
+        <ul>
+          <li><a href="#flavor">原味小麻花</a></li>
+          <li><a href="#flavor">海苔麻花</a></li>
+          <li><a href="#flavor">芝麻麻花</a></li>
+          <li><a href="#flavor">椒盐麻花</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#faq">保存与售后</a></li>
+          <li><a href="#order">礼盒定制</a></li>
+          <li><a href="#order">团购预订</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九1麻花 传统糕点 · 保留所有权利</span>
+      <span>手工麻花 · 现炸现售 · 批次可追溯</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+  <button id="shareBtn" type="button" aria-label="复制页面链接" title="复制链接">⧉</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 举报反馈弹窗 -->
+<div class="modal-mask" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">反馈我们</h3>
+    <p>如果页面信息有误或口味描述需要更新，请留下说明，九1麻花会尽快核对。</p>
+    <label for="reportText" style="position:absolute;left:-9999px">反馈内容</label>
+    <textarea id="reportText" rows="4" placeholder="请描述需要更正的内容"></textarea>
+    <button class="modal-close" id="reportSend" type="button">提交反馈</button>
+    <button class="modal-close" id="reportClose" type="button">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('siteNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var tip=document.getElementById('searchTip');
+  function filterByKeyword(kw){
+    kw=(kw||'').trim().toLowerCase();
+    var items=document.querySelectorAll('#productGrid .product');
+    var shown=0;
+    items.forEach(function(it){
+      var text=(it.dataset.name||'')+' '+(it.dataset.cat||'')+' '+it.textContent;
+      var match=!kw||text.toLowerCase().indexOf(kw)>-1;
+      it.style.display=match?'':'none';
+      if(match)shown++;
+    });
+    document.getElementById('emptyNote').style.display=shown?'none':'block';
+    return shown;
+  }
+  function doSearch(e){
+    e.preventDefault();
+    var kw=searchInput.value.trim();
+    var n=filterByKeyword(kw);
+    if(kw){
+      tip.textContent='已筛选与“'+kw+'”相关的九1麻花口味，共 '+n+' 款。';
+      tip.classList.add('show');
+      document.getElementById('flavor').scrollIntoView({behavior:'smooth'});
+    }else{
+      tip.classList.remove('show');
+    }
+    return false;
+  }
+  window.doSearch=doSearch;
+
+  /* 口味标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var activeCat='all';
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var items=document.querySelectorAll('#productGrid .product');
+    var shown=0;
+    items.forEach(function(it){
+      var cats=(it.dataset.cat||'').split(' ');
+      var catOk=(activeCat==='all')||cats.indexOf(activeCat)>-1;
+      var kwOk=!kw||it.textContent.toLowerCase().indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      it.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    document.getElementById('emptyNote').style.display=shown?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});
+      c.classList.add('active');
+      c.setAttribute('aria-pressed','true');
+      activeCat=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',function(){
+      applyFilter();
+      tip.classList.remove('show');
+    });
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var cnt=like.querySelector('.count');
+      var num=parseInt(cnt.textContent,10)||0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        cnt.textContent=num-1;
+      }else{
+        like.classList.add('liked');
+        cnt.textContent=num+1;
+        showToast('已点赞，感谢支持九1麻花');
+      }
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on=fav.classList.toggle('on');
+      fav.textContent=on?'★':'☆';
+      fav.setAttribute('aria-label',on?'取消收藏此口味':'收藏此口味');
+      showToast(on?'已加入收藏，下次可直接预订':'已取消收藏');
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 预订表单 */
+  var form=document.getElementById('orderForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var phone=document.getElementById('orderPhone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      msg.textContent='请填写正确的 11 位手机号。';
+      return;
+    }
+    msg.textContent='预订已收到，我们将在一个工作日内回电确认。';
+    showToast('九1麻花预订提交成功');
+    form.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 反馈弹窗 */
+  var modal=document.getElementById('reportModal');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('reportText').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('reportClose').addEventListener('click',closeModal);
+  document.getElementById('reportSend').addEventListener('click',function(){
+    var t=document.getElementById('reportText').value.trim();
+    if(!t){showToast('请先填写反馈内容');return;}
+    closeModal();
+    document.getElementById('reportText').value='';
+    showToast('反馈已提交，感谢你的提醒');
+  });
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 页脚快捷反馈入口（长按页脚品牌名） */
+  var footBrand=document.querySelector('footer.site h3');
+  var pressTimer=null;
+  footBrand.addEventListener('pointerdown',function(){pressTimer=setTimeout(openModal,700);});
+  ['pointerup','pointerleave','pointercancel'].forEach(function(ev){
+    footBrand.addEventListener(ev,function(){clearTimeout(pressTimer);});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"九1麻花",
+      "url":"https://www.jiu1mahua.example/",
+      "description":"九1麻花为手工麻花品牌，提供原味、海苔、芝麻、椒盐等口味及礼盒定制服务。",
+      "telephone":"400-888-9010",
+      "address":{
+        "@type":"PostalAddress",
+        "streetAddress":"老街中段18号",
+        "addressCountry":"CN"
+      }
+    },
+    {
+      "@type":"WebSite",
+      "name":"九1麻花官方网站",
+      "url":"https://www.jiu1mahua.example/",
+      "inLanguage":"zh-CN",
+      "description":"九1麻花品牌官网，介绍手工麻花工艺、口味系列、礼盒定制与门店资讯。"
+    },
+    {
+      "@type":"Product",
+      "name":"九1麻花双享礼盒",
+      "brand":{"@type":"Brand","name":"九1麻花"},
+      "description":"含原味与芝麻麻花的独立小袋礼盒，支持手写卡片定制。",
+      "offers":{
+        "@type":"Offer",
+        "availability":"https://schema.org/InStock",
+        "priceCurrency":"CNY",
+        "price":"68"
+      }
+    }
+  ]
+}
+</script>
+</body>
+                                                                                                                                </html>
